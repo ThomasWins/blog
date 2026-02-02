@@ -12,7 +12,7 @@ function App() {
 
   return (
     <div style={{ padding: "40px", fontFamily: "sans-serif" }}>
-      <h1>Blog.thomas.wins</h1>
+      <h1>Blog.thomaswins</h1>
       <p>Backend status: {status}</p>
     </div>
   );
