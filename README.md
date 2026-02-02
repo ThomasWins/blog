@@ -1,6 +1,6 @@
 # Personal Blog
 
-A full-stack personal blogging platform built with modern web technologies and containerized deployment infrastructure.
+A full-stack personal blogging platform built using MERN stack, Cloudflare, and Docker
 
 ## Tech Stack
 
