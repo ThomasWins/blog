@@ -30,7 +30,7 @@ function Navbar() {
               </a>
             </li>
             <li className="nav-item">
-              <a className="nav-link" href="https://blog.thomaswins.com/recent" target="_blank">
+              <a className="nav-link" href="https://blog.thomaswins.com/recent">
                 Recent
               </a>
             </li>
@@ -40,12 +40,7 @@ function Navbar() {
               </a>
             </li>
             <li className="nav-item">
-              <a
-                className="nav-link"
-                href="https://github.com/thomaswins/blog"
-                target="_blank"
-                rel="noreferrer"
-                >
+              <a className="nav-link" href="https://github.com/thomaswins/blog" target="_blank" rel="noreferrer">
                 Code
               </a>
             </li>
