@@ -16,6 +16,9 @@ services:
   frontend:
     build: ./frontend
     container_name: frontend
+    volumes:
+      - ./frontend/src:/app/src
+      - ./frontend/index.html:/app/index.html
     restart: always
 
   nginx:
