@@ -1,10 +1,12 @@
+import { Link } from 'react-router-dom'
+
 function Navbar() {
   return (
-    <nav className="navbar navbar-expand-lg navbar-light bg-white py-3">
+    <nav className="navbar navbar-expand-lg navbar-light bg-white py-3 custom-navbar">
       <div className="container px-5">
-        <a className="navbar-brand" href="https://blog.thomaswins.com/home">
+        <Link className="navbar-brand" to="/">
           <span className="fw-bolder text-primary brand-font">ThomasWins</span>
-        </a>
+        </Link>
 
         <button
           className="navbar-toggler"
@@ -20,19 +22,19 @@ function Navbar() {
         <div className="collapse navbar-collapse" id="navbarSupportedContent">
           <ul className="navbar-nav ms-auto mb-2 mb-lg-0 small fw-bolder">
             <li className="nav-item">
-              <a className="nav-link" href="https://blog.thomaswins.com/">
+              <Link className="nav-link" to="/">
                 Home
-              </a>
+              </Link>
             </li>
             <li className="nav-item">
-              <a className="nav-link" href="https://blog.thomaswins.com/photos">
+              <Link className="nav-link" to="/photos">
                 Photography
-              </a>
+              </Link>
             </li>
             <li className="nav-item">
-              <a className="nav-link" href="https://blog.thomaswins.com/recent">
+              <Link className="nav-link" to="/recent">
                 Recent
-              </a>
+              </Link>
             </li>
             <li className="nav-item">
               <a className="nav-link" href="https://thomaswins.com">

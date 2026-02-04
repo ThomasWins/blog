@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import backgroundImage from "../../assets/app_images/everest.webp";
+import backgroundImage from "../../assets/app_images/grand.jpg";
 import "../css/App.css";
 
 function App() {
